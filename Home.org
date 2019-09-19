@@ -2,12 +2,12 @@
 Goal: A working prototype with menu, search bar and the ability to upload menus locally.
 
 Stories/Team Capacity:  
-          * Menu - 5
-          * Search Bar - 15
-          * Users Uploading Menus by PDF/Photo locally - 20
-          * UI - 20
-          * Settings - 5
-          * Basic Database - 15
-          * Documentation - 40
+          * Menu - 5(Md)
+          * Search Bar - 15(Hui)
+          * Users Uploading Menus by PDF/Photo locally - 20(Austin)
+          * UI - 20(Robert)
+          * Settings - 5(Md)
+          * Basic Database - 15(Sameer)
+          * Documentation - 40(Everyone)
  
 
