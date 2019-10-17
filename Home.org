@@ -13,4 +13,11 @@ A working prototype with menu, search bar and the ability to upload menus locall
           * Basic Database - 15(Sameer)
           * Documentation - 40(Everyone)
  
+* Sprint 2
+
+***  Goal
+
+*** Stories/Team Minutes
+
+** Team Meetings
 
