@@ -13,7 +13,7 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 
 ##  Team Meetings
 
-### Date: 10/15/2019  Time: 6:45-7:30
+### Date: 10/15/2019 | Time: 6:45-7:30
 * Review and go over sprint 1
 * Decide on team roles for sprint 2
 * Documentation and wiki creation for sprint 2
