@@ -15,10 +15,10 @@ A working prototype with menu, search bar and the ability to upload menus locall
 
 *** Stories
 
-          * UI: https://github.com/WSU-4110/Menu-Hub/issues/20
-          * Main Menu: https://github.com/WSU-4110/Menu-Hub/issues/16
-          * Settings: https://github.com/WSU-4110/Menu-Hub/issues/8
-          * Searching: https://github.com/WSU-4110/Menu-Hub/issues/1
-          * Adding Menus by PDF/Photo: https://github.com/WSU-4110/Menu-Hub/issues/2
-          * Database: https://github.com/WSU-4110/Menu-Hub/issues/13
+          * UI: [[https://github.com/WSU-4110/Menu-Hub/issues/20][https://github.com/WSU-4110/Menu-Hub/issues/20]]
+          * Main Menu: [[https://github.com/WSU-4110/Menu-Hub/issues/16][https://github.com/WSU-4110/Menu-Hub/issues/16]]
+          * Settings: [[https://github.com/WSU-4110/Menu-Hub/issues/8][https://github.com/WSU-4110/Menu-Hub/issues/8]]
+          * Searching: [[https://github.com/WSU-4110/Menu-Hub/issues/1][https://github.com/WSU-4110/Menu-Hub/issues/1]]
+          * Adding Menus by PDF/Photo: [[https://github.com/WSU-4110/Menu-Hub/issues/2][https://github.com/WSU-4110/Menu-Hub/issues/2]]
+          * Database: [[https://github.com/WSU-4110/Menu-Hub/issues/13][https://github.com/WSU-4110/Menu-Hub/issues/13]]
 
