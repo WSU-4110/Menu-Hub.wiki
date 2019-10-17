@@ -6,10 +6,10 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 
 ### Stories/Team Minutes
 
-* UI Overhaul/Upload
-* UI/GPS Research
-* Search Functionality
-* Settings and Main Menu/Feed
-* Database Set Up/Upload
+* UI Overhaul/Upload(Austin)
+* UI/GPS Research(Robert)
+* Search Functionality(Hui)
+* Settings and Main Menu/Feed(Md)
+* Database Set Up/Upload(Sameer)
 
 ### Team Meetings
