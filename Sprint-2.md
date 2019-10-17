@@ -3,13 +3,25 @@
 ##  Goal
 
 Building off Sprint 1 by developing a fully functional and comprehensible UI, ability to upload menus to a database and search for them on the app, and start researching on the ability to use GPS to find restaurants nearby.
-##  Stories/Team Minutes
+
+##  Team Hours
 
 * UI Overhaul/Upload(Austin)
 * UI/GPS Research(Robert)
 * Search Functionality(Hui)
 * Settings and Main Menu/Feed(Md)
 * Database Set Up/Upload(Sameer)
+
+## Stories
+* UI: [https://github.com/WSU-4110/Menu-Hub/issues/20](https://github.com/WSU-4110/Menu-Hub/issues/20)
+* Database: [https://github.com/WSU-4110/Menu-Hub/issues/13](https://github.com/WSU-4110/Menu-Hub/issues/13)
+* GPS:[https://github.com/WSU-4110/Menu-Hub/issues/10](https://github.com/WSU-4110/Menu-Hub/issues/10)
+* Main Menu: [https://github.com/WSU-4110/Menu-Hub/issues/16](https://github.com/WSU-4110/Menu-Hub/issues/16)
+* Feed: [https://github.com/WSU-4110/Menu-Hub/issues/7](https://github.com/WSU-4110/Menu-Hub/issues/7)
+* Settings: [https://github.com/WSU-4110/Menu-Hub/issues/8](https://github.com/WSU-4110/Menu-Hub/issues/8)
+* Search: [https://github.com/WSU-4110/Menu-Hub/issues/1](https://github.com/WSU-4110/Menu-Hub/issues/1)
+* Uploading/Saving to Database: [https://github.com/WSU-4110/Menu-Hub/issues/19](https://github.com/WSU-4110/Menu-Hub/issues/19)
+* Online Capability: [https://github.com/WSU-4110/Menu-Hub/issues/12](https://github.com/WSU-4110/Menu-Hub/issues/12)
 
 ##  Team Meetings
 
