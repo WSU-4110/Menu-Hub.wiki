@@ -17,3 +17,4 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 * Review and go over sprint 1
 * Decide on team roles for sprint 2
 * Documentation and wiki creation for sprint 2
+------------------------------------------------
