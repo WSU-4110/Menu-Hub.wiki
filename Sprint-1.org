@@ -4,7 +4,7 @@
 
 A working prototype with menu, search bar and the ability to upload menus locally.
 
-*** Stories/Team Minutes  
+*** Team Hours  
           * Menu - 5(Md)
           * Search Bar - 15(Hui)
           * Users Uploading Menus by PDF/Photo locally - 20(Austin)
@@ -12,4 +12,13 @@ A working prototype with menu, search bar and the ability to upload menus locall
           * Settings - 5(Md)
           * Basic Database - 15(Sameer)
           * Documentation - 40(Everyone)
+
+*** Stories
+
+* UI: https://github.com/WSU-4110/Menu-Hub/issues/20
+* Main Menu: https://github.com/WSU-4110/Menu-Hub/issues/16
+* Settings: https://github.com/WSU-4110/Menu-Hub/issues/8
+* Searching: https://github.com/WSU-4110/Menu-Hub/issues/1
+* Adding Menus by PDF/Photo: https://github.com/WSU-4110/Menu-Hub/issues/2
+* Database: https://github.com/WSU-4110/Menu-Hub/issues/13
 
