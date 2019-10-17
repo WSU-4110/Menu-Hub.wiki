@@ -1,8 +1,10 @@
 * Sprint 1
 
-Goal: A working prototype with menu, search bar and the ability to upload menus locally.
+*** Goal
 
-Stories/Team Capacity:  
+A working prototype with menu, search bar and the ability to upload menus locally.
+
+*** Stories/Team Minutes  
           * Menu - 5(Md)
           * Search Bar - 15(Hui)
           * Users Uploading Menus by PDF/Photo locally - 20(Austin)
