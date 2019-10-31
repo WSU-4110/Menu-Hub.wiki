@@ -31,16 +31,16 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 * Documentation and wiki creation for sprint 2
 ------------------------------------------------
 ### Date: 10/17/2019 | Time: 7:00-8:45
-*Went over once more our roles in sprint two
-*Went over time usage per person and wiki
+* Went over once more our roles in sprint two
+* Went over time usage per person and wiki
 
 ------------------------------------------------
 ### Date: 10/22/2019 | Time: 6:45-7:30
-*Discussed our progress through sprint 2
-*Talked about assignment #4 and planned out how to complete it
+* Discussed our progress through sprint 2
+* Talked about assignment #4 and planned out how to complete it
 
 ------------------------------------------------
 ### Date: 10/29/2019 | Time: 6:45-7:30
-*Putting the individual modules together
-*Discussing what we have done so far in the sprint
-*Going over presentation and our plan
+* Putting the individual modules together
+* Discussing what we have done so far in the sprint
+* Going over presentation and our plan
