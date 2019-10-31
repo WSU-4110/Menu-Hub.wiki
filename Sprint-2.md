@@ -6,11 +6,12 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 
 ##  Team Hours
 
-* UI Overhaul/Upload(Austin)
-* UI/GPS Research(Robert)
-* Search Functionality(Hui)
-* Settings and Main Menu/Feed(Md)
-* Database Set Up/Upload(Sameer)
+* UI Overhaul/Upload(Austin) 15hr
+* UI/GPS Research(Robert) 15hr
+* Search Functionality(Hui) 20hr
+* Settings and Main Menu/Feed(Md) 15hr
+* Database Set Up/Upload(Sameer) 15hr
+* Documentation 40hr
 
 ## Stories
 * UI: [https://github.com/WSU-4110/Menu-Hub/issues/20](https://github.com/WSU-4110/Menu-Hub/issues/20)
