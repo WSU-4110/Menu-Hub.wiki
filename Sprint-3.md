@@ -1,7 +1,7 @@
 #  Sprint 3
 
 ##  Goal
-
+To bug fix and implement our final few features, and to finalize a fully fleshed out and working app that is market ready.
 
 ##  Team Hours
 
