@@ -5,8 +5,8 @@ To bug fix and implement our final few features, and to finalize a fully fleshed
 
 ##  Team Hours
 
-* UI Finishing Touches/Create a new Home Page with complete functionality(Austin)
-* GPS/UI (Robert) 
+* UI/Create a new Home Page with complete functionality/Splash Screen(Austin)
+* GPS (Robert) 
 * Login/Regstration & Users(Hui) 
 * Reporting/Flagging Menus(Md) 
 * Favoriting/Saving Menus(Sameer)
