@@ -46,5 +46,5 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 * Discussing what we have done so far in the sprint
 * Going over presentation and our plan
 
-*** Sprint 1 Retrospective
+## Sprint 1 Retrospective
 We all agreed that we made great progress on our app in sprint 1 and laid down a solid foundation to build upon for the next two sprints. The sprint overall went smoothly with everyone doing their part and if anything, looking back, we almost could've done more for the sprint with how efficiently and quickly we finished each of our individual parts. Overall though we felt we had a great sprint 1 and are looking forward to adding more features to the app in sprint 2.
