@@ -16,25 +16,25 @@ To bug fix and implement our final few features, and to finalize a fully fleshed
 
 ##  Team Meetings
 ### Date: 10/04/2019 | Time: 6:45-7:30
-* Review and go over sprint 1
-* Decide on team roles for sprint 2
-* Documentation and wiki creation for sprint 2
+* Review and go over sprint 2
+* Decide on team roles for sprint 3
+* Documentation and wiki creation for sprint 3
 
 ------------------------------------------------
-### Date: 10/06/2019 | Time: 6:45-7:30
-* Review and go over sprint 1
-* Decide on team roles for sprint 2
-* Documentation and wiki creation for sprint 2
+### Date: 10/06/2019 | Time: 7:00-8:45
+* Refine our roles and set in stone what we were going to do for sprint 3
+* Go over some other group planning and plans for finishing up the project
 
 ------------------------------------------------
-### Date: 11/11/2019 | Time: 7:00-8:45
-* Went over once more our roles in sprint two
+### Date: 11/11/2019 | Time: 6:45-7:30
+* Went over what we have done so far in sprint 3
 * Went over time usage per person and wiki
+* Talked about what was achievable for this sprint
 
 ------------------------------------------------
-### Date: 11/13/2019 | Time: 6:45-7:30
-* Discussed our progress through sprint 2
-* Talked about assignment #4 and planned out how to complete it
+### Date: 11/13/2019 | Time: 7:00-8:45
+* Discussed our progress through sprint 3
+* Talked about assignment #5
 
 ------------------------------------------------
 ### Date: 11/18/2019 | Time: 6:45-7:30
