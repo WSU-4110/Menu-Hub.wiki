@@ -13,6 +13,13 @@ To bug fix and implement our final few features, and to finalize a fully fleshed
 * Documentation 40hr
 
 ## Stories
+* UI: [https://github.com/WSU-4110/Menu-Hub/issues/20](https://github.com/WSU-4110/Menu-Hub/issues/20)
+* GPS:[https://github.com/WSU-4110/Menu-Hub/issues/10](https://github.com/WSU-4110/Menu-Hub/issues/10)
+* Main Menu: [https://github.com/WSU-4110/Menu-Hub/issues/16](https://github.com/WSU-4110/Menu-Hub/issues/16)
+* Distance Measuring: [https://github.com/WSU-4110/Menu-Hub/issues/18](https://github.com/WSU-4110/Menu-Hub/issues/18)
+* Reporting Menus: [https://github.com/WSU-4110/Menu-Hub/issues/15](https://github.com/WSU-4110/Menu-Hub/issues/15)
+* Login/Registration: [https://github.com/WSU-4110/Menu-Hub/issues/14](https://github.com/WSU-4110/Menu-Hub/issues/14)
+* Favorites: [https://github.com/WSU-4110/Menu-Hub/issues/3](https://github.com/WSU-4110/Menu-Hub/issues/3)
 
 ##  Team Meetings
 ### Date: 10/04/2019 | Time: 6:45-7:30
