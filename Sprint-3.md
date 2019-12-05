@@ -23,7 +23,7 @@ To bug fix and implement our final few features, and to finalize a fully fleshed
 
 ##  Team Meetings
 ### Date: 10/04/2019 | Time: 6:45-7:30
-* Sprint 2 Retrospective
+* Sprint 2 Retrospective(see bottom of page)
 * Decide on team roles for sprint 3
 * Documentation and wiki creation for sprint 3
 
@@ -48,3 +48,6 @@ To bug fix and implement our final few features, and to finalize a fully fleshed
 * Putting the individual modules together
 * Discussing what we have done so far in the sprint
 * Going over presentation and our plan
+
+## Sprint 2 Retrospective
+Although sprint 2 went pretty smoothly, we felt it wasn't as smooth as the first one. The biggest reason for this was taking on more time consuming and larger features that needed to be implemented in this sprint, and the second was we waited almost until the last second to complete the sprint and put all of the pieces together. Our end product for the sprint came out great and we accomplished everything we set out to do for this sprint, it just wasn't the smoothest ride and led to some close calls when it came to time.
