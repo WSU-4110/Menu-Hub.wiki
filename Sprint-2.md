@@ -27,7 +27,7 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 ##  Team Meetings
 
 ### Date: 10/15/2019 | Time: 6:45-7:30
-* Review and go over sprint 1
+* Sprint 1 Retrospective Meeting(see bottom of page)
 * Decide on team roles for sprint 2
 * Documentation and wiki creation for sprint 2
 ------------------------------------------------
@@ -45,3 +45,6 @@ Building off Sprint 1 by developing a fully functional and comprehensible UI, ab
 * Putting the individual modules together
 * Discussing what we have done so far in the sprint
 * Going over presentation and our plan
+
+*** Sprint 1 Retrospective
+We all agreed that we made great progress on our app in sprint 1 and laid down a solid foundation to build upon for the next two sprints. The sprint overall went smoothly with everyone doing their part and if anything, looking back, we almost could've done more for the sprint with how efficiently and quickly we finished each of our individual parts. Overall though we felt we had a great sprint 1 and are looking forward to adding more features to the app in sprint 2.
