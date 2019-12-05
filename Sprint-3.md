@@ -23,7 +23,7 @@ To bug fix and implement our final few features, and to finalize a fully fleshed
 
 ##  Team Meetings
 ### Date: 10/04/2019 | Time: 6:45-7:30
-* Review and go over sprint 2
+* Sprint 2 Retrospective
 * Decide on team roles for sprint 3
 * Documentation and wiki creation for sprint 3
 
